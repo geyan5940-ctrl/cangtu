@@ -1,0 +1,17 @@
+Sound recordings / 录音来源与授权
+
+Open Vault — Funkelfang, Freesound
+https://freesound.org/people/Funkelfang/sounds/844296/
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Recording of a mechanical safe. Adapted for the latch, opening and closing sounds.
+
+Bank Vault Combination Lock Sound - V4 — Pixeliota, Freesound
+https://freesound.org/people/Pixeliota/sounds/678252/
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Adapted for the three dial ticks.
+
+Changes: selected excerpts, trimmed, faded, equalized, normalized, re-timed,
+mixed and encoded to mono MP3. Individual ticks are pitch-varied during playback.
+片段经裁剪、淡入淡出、均衡、归一化、重排、混音及单声道转码。音效内嵌在 samples.js，无需联网。
